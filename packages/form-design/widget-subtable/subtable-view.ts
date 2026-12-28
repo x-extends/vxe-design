@@ -130,6 +130,12 @@ const ViewSubItemComponent = defineVxeComponent({
         fixed: null,
         source: '',
         type: '',
+        // 单选框/复选框
+        checked: false,
+        disabled: false,
+        visible: false,
+        // 复选框
+        indeterminate: false,
         level: 1,
         visibleData: [],
         items: [],

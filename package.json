@@ -59,7 +59,7 @@
     "vue": "3.4.27",
     "vue-router": "~4.5.1",
     "vxe-pc-ui": "4.22.1",
-    "vxe-table": "4.25.0-beta.2"
+    "vxe-table": "4.24.0"
   },
   "allowScripts": {
     "esbuild": true,
